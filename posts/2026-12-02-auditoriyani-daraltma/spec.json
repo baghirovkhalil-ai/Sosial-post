@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-02-auditoriyani-daraltma",
+ "type": "reel",
+ "tag": "META ADS",
+ "musicSeed": 110,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Reklam baha başa gəlir?", "big": "Çox dar", "sub": "Auditoriyanı ~sıxma~",
+   "cap": "Auditoriyanı çox daraldırsan?",
+   "vo": "Reklamın baha başa gəlir? Bəlkə auditoriyanı həddən artıq daraldırsan."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "red", "title": "Hər marağı seçmə", "sub": "~10 maraq~ + dar yaş = kiçik auditoriya", "visual": "cross",
+   "cap": "Çox maraq seçmək auditoriyanı kiçildir",
+   "vo": "On maraq, dar yaş aralığı, bir rayon. Auditoriya kiçilir, reklam bahalaşır."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "cyan", "title": "Genişə burax", "sub": "Şəhər, yaş, *Advantage+* auditoriya", "visual": "target",
+   "cap": "Geniş hədəfləmə ilə başla",
+   "vo": "Bunun əvəzinə genişə burax: şəhər, yaş və Advantage+ auditoriya. Alqoritm alıcını özü tapır."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "yellow", "title": "Kreativ hədəfləyir", "sub": "Vizual və mətn _kimə_ olduğunu deyir", "visual": "bars",
+   "cap": "İndi hədəfləməni kreativ edir",
+   "vo": "İndi hədəfləməni kreativ edir. Vizual və mətn kimə yazdığını aydın desin."},
+  {"kind": "compare", "dur": 4.6, "title": "Fərq", "badLabel": "Dar", "bad": "~Maraq~ yığını, zəif şəkil", "goodLabel": "Geniş", "good": "Geniş auditoriya + *güclü* kreativ",
+   "cap": "Dar hədəf yox, güclü kreativ",
+   "vo": "Maraq yığını və zəif şəkil yox. Geniş auditoriya və güclü kreativ."},
+  {"kind": "list", "dur": 4.6, "title": "Kreativdə olsun", "items": ["İlk saniyədə problem", "Kimə olduğu yazılsın", "Qiymət və ya təklif", "Aydın düymə"],
+   "cap": "Güclü kreativin 4 hissəsi",
+   "vo": "Kreativdə bunlar olsun: ilk saniyədə problem, kimə olduğu, təklif və aydın düymə."},
+  {"kind": "cta", "dur": 4.4, "small": "Reklamına baxım?", "big": "REKLAM", "sub": "Direktə *REKLAM* yaz", "button": "DM: REKLAM →",
+   "cap": "Direktə REKLAM yaz",
+   "vo": "Reklamına baxmağımı istəyirsən? Direktə REKLAM yaz."}
+ ]
+}

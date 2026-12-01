@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-02-profil-niye-izlemir",
+ "type": "reel",
+ "tag": "INSTAGRAM",
+ "musicSeed": 109,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Profilinə girir, çıxır", "big": "Niyə?", "sub": "İzləməməyin *3 səbəbi*",
+   "cap": "Profilə gələn niyə izləmir?",
+   "vo": "Profilinə gəlirlər, amma izləmirlər? Bunun adətən üç səbəbi var."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Bio aydın deyil", "sub": "Kimə və nə *fayda* verirsən?", "visual": "target",
+   "cap": "Birinci: bio aydın deyil",
+   "vo": "Birinci: bio. Üç saniyədə aydın olmalıdır: kimə kömək edirsən və nə fayda verirsən."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Pin post yoxdur", "sub": "Ən _yaxşı_ 3 postu yuxarı bərkit", "visual": "bars",
+   "cap": "İkinci: pin post yoxdur",
+   "vo": "İkinci: pin post. Ən çox baxılan və ən faydalı üç postunu yuxarıda bərkit."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "red", "title": "Highlights qarışıq", "sub": "~Köhnə~ story yox, *qiymət, rəy, nəticə*", "visual": "cross",
+   "cap": "Üçüncü: highlights qarışıqdır",
+   "vo": "Üçüncü: highlights. Köhnə story-lər yox, qiymət, rəylər və nəticələr olsun."},
+  {"kind": "compare", "dur": 4.6, "title": "Bio nümunəsi", "badLabel": "Zəif", "bad": "~Həyat gözəldir~", "goodLabel": "Güclü", "good": "Bakıda kafelərə *SMM* | 50+ layihə",
+   "cap": "Ümumi söz yox, konkret fayda",
+   "vo": "Ümumi sözlər yazma. Kimə nə etdiyini konkret yaz."},
+  {"kind": "list", "dur": 4.6, "title": "5 dəqiqəlik yoxlama", "items": ["Bio: kimə + fayda", "3 pin post", "Highlights: qiymət, rəy", "Düymə: WhatsApp / DM"],
+   "cap": "Bu gün 5 dəqiqəyə yoxla",
+   "vo": "Bu gün beş dəqiqə ayır və profilini bu siyahı ilə yoxla."},
+  {"kind": "cta", "dur": 4.4, "small": "Profilini yoxlayım?", "big": "PROFİL", "sub": "Direktə *PROFİL* yaz", "button": "DM: PROFİL →",
+   "cap": "Direktə PROFİL yaz",
+   "vo": "Profilinə baxmağımı istəyirsən? Direktə PROFİL yaz."}
+ ]
+}
