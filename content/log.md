@@ -85,3 +85,6 @@
 | 2026-12-02 12:00 | Profilə gələn niyə izləmir? 3 səbəb | reel | Instagram | v3, seed 109, #46, Metricool 449726730 |
 | 2026-12-02 20:00 | Reklamda auditoriyanı çox daraltma | reel | Ads | v3, seed 110, #47, Metricool 449726837 |
 - 2026-12-01: 11-27…12-01 üçün log-da reel yoxdur (bu günlər planlanmayıb); 12-02-dən davam edildi.
+| 2026-12-03 12:00 | Sosial sübut: '100+ müştəri' necə yazılmalı | reel | Psixologiya | v3, seed 111, #48, Metricool 451289722 |
+| 2026-12-03 20:00 | WhatsApp-da hazır cavablar: vaxta qənaət | reel | Biznes | v3, seed 112, #49, Metricool 451289812 |
+- 2026-12-02: ideas.json-a 10 yeni ideya əlavə edildi (#53–62).
