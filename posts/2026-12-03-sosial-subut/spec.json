@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-03-sosial-subut",
+ "type": "reel",
+ "tag": "PSİXOLOGİYA",
+ "musicSeed": 111,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Hamı yazır: 100+ müştəri", "big": "İnanmırlar", "sub": "Sosial sübutu *düz* yaz",
+   "cap": "100+ müştəri yazırsan, inanmırlar?",
+   "vo": "Profilində yüz plus müştəri yazırsan, amma inanmırlar? Çünki hamı belə yazır."},
+  {"kind": "compare", "dur": 4.8, "title": "Ümumi yox, konkret", "badLabel": "Zəif", "bad": "~100+ razı müştəri~", "goodLabel": "Güclü", "good": "*127* kafe və mağaza ilə işləmişik",
+   "cap": "Yuvarlaq rəqəm yox, dəqiq rəqəm",
+   "vo": "Yuvarlaq rəqəm reklam kimi görünür. Dəqiq rəqəm və kimlərlə işlədiyin inam yaradır."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Real rəy göstər", "sub": "Ad, şəkil, *ekran görüntüsü*", "visual": "target",
+   "cap": "Birinci: real rəy göstər",
+   "vo": "Birinci: real rəy. Müştərinin adı, şəkli, mesajının ekran görüntüsü olsun."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Nəticəni yaz", "sub": "Nə _dəyişdi_? Rəqəmlə", "visual": "bars",
+   "cap": "İkinci: nəticəni rəqəmlə yaz",
+   "vo": "İkinci: nəticə. Müştərinin işində nə dəyişdi? Mümkünsə rəqəmlə göstər."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "red", "title": "Saxta rəy yox", "sub": "~Uydurma~ rəy bir dəfə tutulur", "visual": "cross",
+   "cap": "Üçüncü: heç vaxt saxta rəy",
+   "vo": "Üçüncü: saxta rəy yazma. Bir dəfə tutulsan, bütün etibar gedir."},
+  {"kind": "list", "dur": 4.6, "title": "Harada göstər?", "items": ["Bio-da dəqiq rəqəm", "Highlights: RƏYLƏR", "Reklamda müştəri sözü", "Satış mesajında nəticə"],
+   "cap": "Sübutu hər yerdə göstər",
+   "vo": "Sübutu bio-da, highlights-da, reklamda və satış mesajında göstər."},
+  {"kind": "cta", "dur": 4.4, "small": "Bio-nu birlikdə yazaq?", "big": "SÜBUT", "sub": "Direktə *SÜBUT* yaz", "button": "DM: SÜBUT →",
+   "cap": "Direktə SÜBUT yaz",
+   "vo": "Profilinə uyğun sosial sübut yazmaq istəyirsən? Direktə SÜBUT yaz."}
+ ]
+}

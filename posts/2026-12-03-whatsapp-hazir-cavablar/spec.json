@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-03-whatsapp-hazir-cavablar",
+ "type": "reel",
+ "tag": "BİZNES",
+ "musicSeed": 112,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Gündə 30 dəfə eyni cavab?", "big": "Bəsdir", "sub": "WhatsApp *hazır cavablar*",
+   "cap": "Eyni sualı gündə 30 dəfə cavablayırsan?",
+   "vo": "Qiymət nədir, ünvan haradır, çatdırılma var? Hər gün eyni suallara əllə cavab verirsən?"},
+  {"kind": "step", "dur": 4.8, "num": "01", "color": "cyan", "title": "Hazır cavablar", "sub": "*/qiymet* yaz, mətn özü gəlsin", "visual": "target",
+   "cap": "Birinci: hazır cavablar",
+   "vo": "Birinci: WhatsApp Business-də hazır cavablar qur. Slash yazırsan, hazır mətn özü gəlir."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Salam mesajı", "sub": "Yeni müştəriyə _avtomatik_ salam", "visual": "bars",
+   "cap": "İkinci: avtomatik salam mesajı",
+   "vo": "İkinci: salam mesajı. Yeni yazan müştəri dərhal cavab alır."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "red", "title": "İş vaxtından kənar", "sub": "Cavabsız ~itirmə~, sabah yazırıq de", "visual": "cross",
+   "cap": "Üçüncü: iş vaxtından kənar mesaj",
+   "vo": "Üçüncü: iş vaxtından kənar mesaj. Gecə yazan müştəri cavabsız qalmasın."},
+  {"kind": "chat", "dur": 5.0, "title": "Hazır cavab nümunəsi", "msgs": [{"from": "user", "text": "Salam, qiymət neçədir?"}, {"from": "ai", "text": "Salam! Qiymətlər kataloqdadır. Hansı məhsul maraqlıdır? Ölçünü yazın, dərhal deyim."}],
+   "cap": "Qiyməti de, sonra sual ver",
+   "vo": "Yaxşı hazır cavab qiyməti verir və sonda sual verir ki, söhbət davam etsin."},
+  {"kind": "list", "dur": 4.6, "title": "Bu gün qur", "items": ["Qiymət", "Ünvan və xəritə", "Çatdırılma", "Ödəniş üsulları", "Kataloq linki"],
+   "cap": "Bu 5 cavabı bu gün qur",
+   "vo": "Bu beş hazır cavabı bu gün qur. Hər gün saatlarla vaxt qazanacaqsan."},
+  {"kind": "cta", "dur": 4.4, "small": "Mətnləri hazır göndərim?", "big": "WHATSAPP", "sub": "Direktə *CAVAB* yaz", "button": "DM: CAVAB →",
+   "cap": "Direktə CAVAB yaz",
+   "vo": "Bu beş cavabın hazır mətnlərini istəyirsən? Direktə CAVAB yaz."}
+ ]
+}

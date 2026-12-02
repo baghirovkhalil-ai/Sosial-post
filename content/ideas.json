@@ -442,19 +442,21 @@
  },
  {
   "n": 48,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Psixologiya",
   "hook": "Sosial sübut: '100+ müştəri' necə yazılmalı",
-  "angle": "Konkret rəqəm, rəy, ekran görüntüsü"
+  "angle": "Konkret rəqəm, rəy, ekran görüntüsü",
+  "date": "2026-12-03"
  },
  {
   "n": 49,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Biznes",
   "hook": "WhatsApp-da hazır cavablar: vaxta qənaət",
-  "angle": "Quick replies, kataloq, salam mesajı"
+  "angle": "Quick replies, kataloq, salam mesajı",
+  "date": "2026-12-03"
  },
  {
   "n": 50,
@@ -463,5 +465,85 @@
   "pillar": "AI",
   "hook": "AI ilə rəy cavabları: nəzakətli və sürətli",
   "angle": "Müsbət və mənfi rəyə prompt"
+ },
+ {
+  "n": 53,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Ads",
+  "hook": "Meta AI köməkçisi reklamı özü qurur: nəyi yoxlamalısan?",
+  "angle": "Avtomatlaşdırma + insan nəzarəti: auditoriya, büdcə, kreativ yoxlaması"
+ },
+ {
+  "n": 54,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Instagram",
+  "hook": "Repost düyməsi: başqasının Reels-ini paylaşmaq sənə nə verir?",
+  "angle": "Repost-dan kəşfət üçün istifadə, öz kontentinlə balans"
+ },
+ {
+  "n": 55,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Psixologiya",
+  "hook": "Müştəri niyə 'fikirləşim' deyir? 3 gizli səbəb",
+  "angle": "Qorxu, aydınsızlıq, vaxt — hər birinə cavab"
+ },
+ {
+  "n": 56,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "AI",
+  "hook": "ChatGPT ilə 1 dəqiqəyə Reels ssenarisi",
+  "angle": "Hook + 3 bənd + CTA promptu"
+ },
+ {
+  "n": 57,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Biznes",
+  "hook": "Novruz yox, Yeni il: dekabrda satışı artıran 5 ideya",
+  "angle": "Hədiyyə paketi, sertifikat, son tarix"
+ },
+ {
+  "n": 58,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Ads",
+  "hook": "Reklamda 1 kreativ yox, 3-5 kreativ niyə?",
+  "angle": "Meta-ya seçim imkanı, test məntiqi"
+ },
+ {
+  "n": 59,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Instagram",
+  "hook": "Instagram Xəritəsi: biznesini orada göstər",
+  "angle": "Məkan nişanı, story-də location, Google Xəritə ilə birlikdə"
+ },
+ {
+  "n": 60,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Psixologiya",
+  "hook": "Pulsuz çatdırılma niyə endirimdən yaxşı işləyir",
+  "angle": "Qiymət yox, maneə aradan qalxır"
+ },
+ {
+  "n": 61,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "AI",
+  "hook": "AI ilə məhsul şəkli: telefondan studiya görüntüsü",
+  "angle": "Fon dəyişmə, işıq, real məhsul olaraq qalmalı"
+ },
+ {
+  "n": 62,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Biznes",
+  "hook": "Müştərini 2-ci dəfə almağa necə qaytarmalı",
+  "angle": "Təşəkkür mesajı, bonus, xatırlatma"
  }
 ]
