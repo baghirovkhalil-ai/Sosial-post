@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-04-ai-rey-cavablari",
+ "type": "reel",
+ "tag": "AI",
+ "musicSeed": 113,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Mənfi rəy gəldi?", "big": "Tələsmə", "sub": "AI ilə *nəzakətli* cavab",
+   "cap": "Mənfi rəyə dərhal əsəbi cavab yazma",
+   "vo": "Mənfi rəy gəldi və əsəbi cavab yazmaq istəyirsən? Dayan, əvvəl AI-dan kömək al."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Müsbət rəy", "sub": "Adla *təşəkkür* et, detalı xatırla", "visual": "target",
+   "cap": "Müsbət rəyə adla təşəkkür et",
+   "vo": "Birinci: müsbət rəy. Adla təşəkkür et və müştərinin yazdığı detalı xatırlat."},
+  {"kind": "chat", "dur": 5.2, "title": "Prompt: müsbət rəy", "msgs": [{"from": "user", "text": "Bu rəyə 2 cümləlik səmimi cavab yaz, adla müraciət et, yazdığı detalı qeyd et: [rəy]"}, {"from": "ai", "text": "Çox sağ olun, Leyla xanım! Tortun dadı xoşunuza gəldiyinə çox sevindik, yenə gözləyirik."}],
+   "cap": "Rəyi yapışdır, 2 cümlə istə",
+   "vo": "Prompt sadədir: rəyi yapışdır, iki cümləlik səmimi cavab istə, adla müraciət etsin."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "red", "title": "Mənfi rəy", "sub": "~Bəhanə~ yox: üzr + həll", "visual": "cross",
+   "cap": "Mənfi rəydə bəhanə yox, həll",
+   "vo": "İkinci: mənfi rəy. Bəhanə gətirmə. Üzr istə və konkret həll təklif et."},
+  {"kind": "chat", "dur": 5.4, "title": "Prompt: mənfi rəy", "msgs": [{"from": "user", "text": "Mənfi rəyə sakit cavab yaz: üzr istə, mübahisə etmə, həll təklif et, söhbəti DM-ə dəvət et: [rəy]"}, {"from": "ai", "text": "Narahatlığa görə üzr istəyirik. Sifarişi yoxlayıb düzəltmək istəyirik, zəhmət olmasa DM-ə yazın."}],
+   "cap": "Üzr, həll, DM-ə dəvət",
+   "vo": "Mənfi rəy üçün belə yaz: üzr istə, mübahisə etmə, həll təklif et və söhbəti DM-ə apar."},
+  {"kind": "list", "dur": 4.6, "title": "Göndərmədən əvvəl", "items": ["Faktı yoxla", "Öz dilinə sal", "Şablon kimi oxunmasın", "Vəd verdinsə, et"],
+   "cap": "Göndərmədən əvvəl özün yoxla",
+   "vo": "Amma göndərmədən əvvəl yoxla: fakt düzdür, mətn sənin dilindədir və şablon kimi oxunmur."},
+  {"kind": "cta", "dur": 4.4, "small": "Hər iki prompt lazımdır?", "big": "RƏY", "sub": "Direktə *RƏY* yaz", "button": "DM: RƏY →",
+   "cap": "Direktə RƏY yaz",
+   "vo": "Hər iki promptu hazır istəyirsən? Direktə RƏY yaz, göndərim."}
+ ]
+}

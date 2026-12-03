@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-04-meta-ai-reklam-yoxla",
+ "type": "reel",
+ "tag": "META ADS",
+ "musicSeed": 114,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Meta reklamı özü qurur?", "big": "Yoxla", "sub": "AI qurur, *sən* nəzarət et",
+   "cap": "Meta reklamı özü qurur, bəs sən nəyi yoxlayırsan?",
+   "vo": "Meta artıq reklamın çox hissəsini AI ilə özü qurur. Bəs sən nəyi yoxlamalısan?"},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Məkan", "sub": "Yalnız *Bakı* lazımdırsa, yoxla", "visual": "target",
+   "cap": "Birinci: məkan düzdürmü",
+   "vo": "Birinci: məkan. Yalnız Bakıya satırsansa, reklamın harada göstərildiyini yoxla."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Məqsəd", "sub": "Mesaj istəyirsən? _Mesaj_ seç", "visual": "bars",
+   "cap": "İkinci: düzgün məqsəd",
+   "vo": "İkinci: məqsəd. Mesaj istəyirsənsə, məqsəd mesaj olsun, baxış yox."},
+  {"kind": "step", "dur": 4.8, "num": "03", "color": "red", "title": "AI kreativ", "sub": "Dəyişən mətni və şəkli ~yoxlamadan~ buraxma", "visual": "cross",
+   "cap": "Üçüncü: AI dəyişikliklərinə bax",
+   "vo": "Üçüncü: kreativ. AI mətni və şəkli dəyişə bilər. Hər variantın önizləməsinə bax."},
+  {"kind": "step", "dur": 4.4, "num": "04", "color": "yellow", "title": "Büdcə", "sub": "Gündəlik limiti _özün_ qoy", "visual": "bars",
+   "cap": "Dördüncü: büdcə limiti",
+   "vo": "Dördüncü: büdcə. Gündəlik limiti özün qoy və ilk günlərdə hər gün bax."},
+  {"kind": "compare", "dur": 4.8, "title": "Düzgün yanaşma", "bad": "Hər şeyi AI-ya burax", "good": "AI qursun, sən yoxla", "badLabel": "SƏHV", "goodLabel": "DÜZ",
+   "cap": "AI qursun, qərarı sən ver",
+   "vo": "Yəni avtomatlaşdırmadan qorxma, amma hər şeyi ona da buraxma. AI qursun, sən yoxla."},
+  {"kind": "cta", "dur": 4.4, "small": "Reklamına baxım?", "big": "META", "sub": "Direktə *REKLAM* yaz", "button": "DM: REKLAM →",
+   "cap": "Direktə REKLAM yaz",
+   "vo": "Reklam hesabına birlikdə baxaq? Direktə REKLAM yaz."}
+ ]
+}
