@@ -460,19 +460,21 @@
  },
  {
   "n": 50,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "AI",
   "hook": "AI ilə rəy cavabları: nəzakətli və sürətli",
-  "angle": "Müsbət və mənfi rəyə prompt"
+  "angle": "Müsbət və mənfi rəyə prompt",
+  "date": "2026-12-04 12:00"
  },
  {
   "n": 53,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Ads",
   "hook": "Meta AI köməkçisi reklamı özü qurur: nəyi yoxlamalısan?",
-  "angle": "Avtomatlaşdırma + insan nəzarəti: auditoriya, büdcə, kreativ yoxlaması"
+  "angle": "Avtomatlaşdırma + insan nəzarəti: auditoriya, büdcə, kreativ yoxlaması",
+  "date": "2026-12-04 20:00"
  },
  {
   "n": 54,

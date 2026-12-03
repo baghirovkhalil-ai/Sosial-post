@@ -88,3 +88,5 @@
 | 2026-12-03 12:00 | Sosial sübut: '100+ müştəri' necə yazılmalı | reel | Psixologiya | v3, seed 111, #48, Metricool 451289722 |
 | 2026-12-03 20:00 | WhatsApp-da hazır cavablar: vaxta qənaət | reel | Biznes | v3, seed 112, #49, Metricool 451289812 |
 - 2026-12-02: ideas.json-a 10 yeni ideya əlavə edildi (#53–62).
+| 2026-12-04 12:00 | AI ilə rəy cavabları: müsbət və mənfi rəy | reel | AI | v3, seed 113, #50, Metricool 452858675 |
+| 2026-12-04 20:00 | Meta AI reklamı özü qurur: nəyi yoxlamalı | reel | Ads | v3, seed 114, #53, Metricool 452858722 |
