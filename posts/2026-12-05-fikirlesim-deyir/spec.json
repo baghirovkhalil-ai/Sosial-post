@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-05-fikirlesim-deyir",
+ "type": "reel",
+ "tag": "PSİXOLOGİYA",
+ "musicSeed": 116,
+ "scenes": [
+  {
+   "kind": "hook",
+   "dur": 4.2,
+   "small": "Müştəri deyir:",
+   "big": "Fikirləşim",
+   "sub": "Əslində ~nə~ demək istəyir?",
+   "cap": "Müştəri niyə 'fikirləşim' deyir?",
+   "vo": "Müştəri sənə fikirləşim deyir. Bəs əslində nə demək istəyir? 3 gizli səbəb var."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "01",
+   "color": "red",
+   "title": "Qorxu",
+   "sub": "Pulunu *boşa* verməkdən qorxur",
+   "visual": "cross",
+   "cap": "Birinci səbəb: risk qorxusu",
+   "vo": "Birinci: qorxu. Pulunu boşa verməkdən qorxur. Cavab: nümunə, rəy, zəmanət göstər."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "02",
+   "color": "yellow",
+   "title": "Aydın deyil",
+   "sub": "Nə alacağını _tam_ başa düşməyib",
+   "visual": "bars",
+   "cap": "İkinci: təklif aydın deyil",
+   "vo": "İkinci: aydın deyil. Nə alacağını tam başa düşməyib. Cavab: təklifi 3 sadə bəndlə izah et."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "03",
+   "color": "cyan",
+   "title": "Vaxt",
+   "sub": "İndi almaq üçün *səbəb* yoxdur",
+   "visual": "target",
+   "cap": "Üçüncü: tələsməyə səbəb yoxdur",
+   "vo": "Üçüncü: vaxt. İndi almaq üçün səbəb görmür. Cavab: real son tarix və ya bonus ver."
+  },
+  {
+   "kind": "list",
+   "dur": 5.2,
+   "title": "Necə soruş?",
+   "cap": "Səbəbi soruş: qiymət, nəticə, vaxt?",
+   "vo": "Ən yaxşısı soruşmaqdır: sizi ən çox nə düşündürür, qiymət, nəticə, yoxsa vaxt?",
+   "items": [
+    "Sizi ən çox nə düşündürür?",
+    "Qiymət?",
+    "Nəticə?",
+    "Vaxt?"
+   ]
+  },
+  {
+   "kind": "compare",
+   "dur": 4.6,
+   "title": "Fərq",
+   "bad": "Yaxşı, gözləyirəm",
+   "good": "Səbəbi öyrən, cavab ver",
+   "badLabel": "SƏHV",
+   "goodLabel": "DÜZ",
+   "cap": "Gözləmə — səbəbi öyrən",
+   "vo": "Sadəcə gözləmə. Səbəbi öyrən və ona cavab ver."
+  },
+  {
+   "kind": "cta",
+   "dur": 4.2,
+   "small": "Satış mesajına baxım?",
+   "big": "SATIŞ",
+   "sub": "Direktə *SATIŞ* yaz",
+   "button": "DM: SATIŞ →",
+   "cap": "Direktə SATIŞ yaz",
+   "vo": "Satış mesajlarına birlikdə baxaq? Direktə SATIŞ yaz."
+  }
+ ]
+}

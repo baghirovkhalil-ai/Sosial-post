@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-05-repost-duymesi",
+ "type": "reel",
+ "tag": "INSTAGRAM",
+ "musicSeed": 115,
+ "scenes": [
+  {
+   "kind": "hook",
+   "dur": 4.2,
+   "small": "Instagram-da yeni düymə",
+   "big": "Repost",
+   "sub": "Başqasının Reels-i *sənə* nə verir?",
+   "cap": "Başqasının Reels-ini paylaşmaq sənə nə verir?",
+   "vo": "Instagram-da repost düyməsi var. Başqasının Reels-ini paylaşmaq sənə nə verir?"
+  },
+  {
+   "kind": "step",
+   "dur": 4.4,
+   "num": "01",
+   "color": "cyan",
+   "title": "Ayrıca tab",
+   "sub": "Repostlar profildə *ayrı* bölmədə görünür",
+   "visual": "target",
+   "cap": "Repostlar profildə ayrıca tabda görünür",
+   "vo": "Birinci: repostlar profilində ayrıca tabda görünür, öz postlarına qarışmır."
+  },
+  {
+   "kind": "step",
+   "dur": 4.4,
+   "num": "02",
+   "color": "yellow",
+   "title": "İzləyicilər",
+   "sub": "Repost izləyicilərinə də _göstərilə_ bilər",
+   "visual": "bars",
+   "cap": "İzləyicilərin də onu görə bilər",
+   "vo": "İkinci: etdiyin repost izləyicilərinin lentində də göstərilə bilər."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "03",
+   "color": "cyan",
+   "title": "Əlaqə",
+   "sub": "Müəllif bildiriş alır, *tanış* olursan",
+   "visual": "target",
+   "cap": "Müəllif repostu görür — əlaqə başlayır",
+   "vo": "Üçüncü: müəllif repostu görür. Bu, sahəndəki insanlarla tanışlığın başlanğıcıdır."
+  },
+  {
+   "kind": "compare",
+   "dur": 4.8,
+   "title": "Balans",
+   "bad": "Yalnız başqasını paylaş",
+   "good": "Öz kontentin + seçilmiş repost",
+   "badLabel": "SƏHV",
+   "goodLabel": "DÜZ",
+   "cap": "Əsas iş yenə öz kontentindir",
+   "vo": "Amma yalnız repost etmə. Səhifəni öz kontentin böyüdür, repost sadəcə əlavədir."
+  },
+  {
+   "kind": "list",
+   "dur": 4.8,
+   "title": "Nəyi repost et?",
+   "items": [
+    "Müştərinin səni nişan etdiyi video",
+    "Sahənə aid faydalı Reels",
+    "Partnyorların kontenti"
+   ],
+   "cap": "Müştəri videoları, faydalı Reels, partnyorlar",
+   "vo": "Nəyi repost et? Müştərinin səni nişan etdiyi videonu, sahənə aid faydalı Reels-i və partnyorlarını."
+  },
+  {
+   "kind": "cta",
+   "dur": 4.2,
+   "small": "Faydalı oldu?",
+   "big": "Yadda saxla",
+   "sub": "Və *paylaş* — bu da repostdur",
+   "button": "YADDA SAXLA →",
+   "cap": "Yadda saxla və paylaş",
+   "vo": "Faydalı oldusa, yadda saxla. Və bu videonu repost et."
+  }
+ ]
+}
