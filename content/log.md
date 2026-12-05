@@ -92,3 +92,5 @@
 | 2026-12-04 20:00 | Meta AI reklamı özü qurur: nəyi yoxlamalı | reel | Ads | v3, seed 114, #53, Metricool 452858722 |
 | 2026-12-05 12:00 | Repost düyməsi: başqasının Reels-i sənə nə verir | reel | Instagram | v3, seed 115, #54, Metricool 454419191 |
 | 2026-12-05 20:00 | Müştəri niyə 'fikirləşim' deyir? 3 səbəb | reel | Psixologiya | v3, seed 116, #55, Metricool 454419254 |
+| 2026-12-06 12:00 | ChatGPT ilə 1 dəqiqəyə Reels ssenarisi | reel | AI | v3, seed 117, #56, Metricool 455575186 |
+| 2026-12-06 20:00 | Dekabrda satışı artıran 5 Yeni il ideyası | reel | Biznes | v3, seed 118, #57, Metricool 455575214 |
