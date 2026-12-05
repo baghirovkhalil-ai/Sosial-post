@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-06-dekabr-satis-ideyalari",
+ "type": "reel",
+ "tag": "BİZNES",
+ "musicSeed": 118,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Yeni il yaxınlaşır", "big": "5 ideya", "sub": "Dekabrda *satışı artır*",
+   "cap": "Dekabrda satışı artıran 5 ideya",
+   "vo": "Yeni il yaxınlaşır və hamı hədiyyə axtarır. Satışını artırmaq üçün beş sadə ideya."},
+  {"kind": "step", "dur": 4.4, "num": "01", "color": "cyan", "title": "Hədiyyə paketi", "sub": "Hazır *set* seçimi asanlaşdırır", "visual": "target",
+   "cap": "Hazır hədiyyə seti düzəlt",
+   "vo": "Birinci: hazır hədiyyə seti. İnsan seçməkdən yorulur, hazır paket qərarı asanlaşdırır."},
+  {"kind": "step", "dur": 4.4, "num": "02", "color": "yellow", "title": "Hədiyyə sertifikatı", "sub": "Nə alacağını bilməyənə *həll*", "visual": "bars",
+   "cap": "Hədiyyə sertifikatı təklif et",
+   "vo": "İkinci: hədiyyə sertifikatı. Nə alacağını bilməyən müştəri üçün ən rahat seçimdir."},
+  {"kind": "step", "dur": 4.4, "num": "03", "color": "red", "title": "Son tarix", "sub": "Sifariş üçün *son gün* yaz", "visual": "cross",
+   "cap": "Sifariş üçün son tarix yaz",
+   "vo": "Üçüncü: son tarix. Bayrama qədər çatdırmaq üçün sifarişin son gününü açıq yaz."},
+  {"kind": "list", "dur": 4.8, "title": "Daha 2 ideya", "items": ["Korporativ sifariş təklifi", "Pulsuz hədiyyə qablaşdırma"],
+   "cap": "Korporativ sifariş və qablaşdırma",
+   "vo": "Dördüncü: şirkətlərə korporativ hədiyyə təklif et. Beşinci: qablaşdırmanı pulsuz et."},
+  {"kind": "compare", "dur": 4.6, "title": "Post necə olsun?", "bad": "Yeni il endirimi!", "good": "Ana üçün hazır hədiyyə seti. Çatdırılma 28 dekabradək", "badLabel": "Zəif", "goodLabel": "Güclü",
+   "cap": "Ümumi endirim yox, konkret təklif",
+   "vo": "Sadəcə endirim yazma. Kimə, nə və nə vaxta qədər, bunu konkret yaz."},
+  {"kind": "cta", "dur": 4.4, "small": "Kampaniyanı birlikdə quraq?", "big": "YENİ İL", "sub": "Direktə *YENİ İL* yaz", "button": "DM: YENİ İL →",
+   "cap": "Direktə YENİ İL yaz",
+   "vo": "Yeni il kampaniyanı birlikdə quraq? Direktə YENİ İL yaz."}
+ ]
+}

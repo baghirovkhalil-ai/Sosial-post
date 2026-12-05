@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-06-chatgpt-reels-ssenari",
+ "type": "reel",
+ "tag": "AI",
+ "musicSeed": 117,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Reels üçün fikir yoxdur?", "big": "1 dəqiqə", "sub": "ChatGPT ilə *hazır ssenari*",
+   "cap": "Reels ssenarisini 1 dəqiqəyə yaz",
+   "vo": "Reels çəkmək istəyirsən, amma nə deyəcəyini bilmirsən? Bir dəqiqəyə ssenari yazaq."},
+  {"kind": "step", "dur": 4.4, "num": "01", "color": "cyan", "title": "Qarmaq", "sub": "İlk *3 saniyə* hər şeydir", "visual": "target",
+   "cap": "Əvvəl güclü qarmaq istə",
+   "vo": "Birinci: qarmaq. İlk üç saniyədə izləyicini saxlamasan, qalanı heç kim görməyəcək."},
+  {"kind": "step", "dur": 4.4, "num": "02", "color": "yellow", "title": "3 bənd", "sub": "Qısa, konkret, *bir fikir*", "visual": "bars",
+   "cap": "Sonra 3 qısa bənd",
+   "vo": "İkinci: üç qısa bənd. Hər bənddə bir fikir, artıq söz yox."},
+  {"kind": "step", "dur": 4.2, "num": "03", "color": "red", "title": "CTA", "sub": "~Sonu boş~ qalmasın", "visual": "cross",
+   "cap": "Sonda bir aydın CTA",
+   "vo": "Üçüncü: sonda bir aydın çağırış. Saxla, paylaş və ya direktə yaz."},
+  {"kind": "chat", "dur": 5.6, "title": "Prompt", "msgs": [{"from": "user", "text": "Mövzu: [mövzu]. Auditoriya: [kim]. 30 saniyəlik Reels ssenarisi yaz: 1 qarmaq, 3 qısa bənd, 1 CTA. Danışıq dilində."}, {"from": "ai", "text": "Qarmaq: Müştəri qiyməti soruşub yox olur? Bənd 1: ..."}],
+   "cap": "Mövzu, auditoriya, struktur ver",
+   "vo": "Prompt belədir: mövzunu və auditoriyanı yaz, otuz saniyəlik ssenari istə: qarmaq, üç bənd, bir çağırış."},
+  {"kind": "list", "dur": 4.6, "title": "Çəkmədən əvvəl", "items": ["Öz sözlərinlə de", "Faktı yoxla", "5 qarmaq istə, birini seç", "Ucadan oxu"],
+   "cap": "Çəkmədən əvvəl öz dilinə sal",
+   "vo": "Çəkmədən əvvəl mətni öz dilinə sal, faktları yoxla və ucadan bir dəfə oxu."},
+  {"kind": "cta", "dur": 4.4, "small": "Promptu hazır istəyirsən?", "big": "SSENARİ", "sub": "Direktə *SSENARİ* yaz", "button": "DM: SSENARİ →",
+   "cap": "Direktə SSENARİ yaz",
+   "vo": "Bu promptu hazır istəyirsən? Direktə SSENARİ yaz, göndərim."}
+ ]
+}
