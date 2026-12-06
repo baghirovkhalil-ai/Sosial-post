@@ -514,19 +514,21 @@
  },
  {
   "n": 58,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Ads",
   "hook": "Reklamda 1 kreativ yox, 3-5 kreativ niyə?",
-  "angle": "Meta-ya seçim imkanı, test məntiqi"
+  "angle": "Meta-ya seçim imkanı, test məntiqi",
+  "date": "2026-12-07 12:00"
  },
  {
   "n": 59,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Instagram",
   "hook": "Instagram Xəritəsi: biznesini orada göstər",
-  "angle": "Məkan nişanı, story-də location, Google Xəritə ilə birlikdə"
+  "angle": "Məkan nişanı, story-də location, Google Xəritə ilə birlikdə",
+  "date": "2026-12-07 20:00"
  },
  {
   "n": 60,
@@ -551,5 +553,45 @@
   "pillar": "Biznes",
   "hook": "Müştərini 2-ci dəfə almağa necə qaytarmalı",
   "angle": "Təşəkkür mesajı, bonus, xatırlatma"
+ },
+ {
+  "n": 63,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Ads",
+  "hook": "Reklamın 'mesaj' məqsədi: DM-ə gələni satışa çevir",
+  "angle": "Hazır salam mesajı, sürətli cavab, qiymət sualına cavab şablonu"
+ },
+ {
+  "n": 64,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Instagram",
+  "hook": "Google Xəritədə 5 ulduz: rəyi necə istəməli",
+  "angle": "QR kod, satışdan sonra mesaj, cavab vermək — rəy almağın düzgün yolu"
+ },
+ {
+  "n": 65,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Ads",
+  "hook": "Boost düyməsi vs Reklam meneceri: nə fərqi var",
+  "angle": "Məqsəd seçimi, auditoriya, kreativ test — boost nə vaxt kifayətdir"
+ },
+ {
+  "n": 66,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Instagram",
+  "hook": "Saxlanılan Reels: 'yadda saxla' niyə like-dan dəyərlidir",
+  "angle": "Faydalı siyahı, addım-addım, checklist formatı"
+ },
+ {
+  "n": 67,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Biznes",
+  "hook": "Kiçik biznes üçün yerli SEO: '...yaxınlıqda' axtarışı",
+  "angle": "Google profil, ünvan eyni olsun, şəkillər, iş saatları"
  }
 ]
