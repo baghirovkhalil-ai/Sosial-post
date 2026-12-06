@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-07-reklam-3-5-kreativ",
+ "type": "reel",
+ "tag": "META ADS",
+ "musicSeed": 119,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Reklamda 1 şəkil, 1 video?", "big": "Az", "sub": "Niyə *3-5 kreativ* lazımdır",
+   "cap": "Reklamda bir kreativ niyə azdır?",
+   "vo": "Reklama bir şəkil qoyub gözləyirsən? Bax, niyə üç-beş kreativ lazımdır."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Seçim", "sub": "Meta-ya *seçim* imkanı ver", "visual": "target",
+   "cap": "Birinci: alqoritmə seçim ver",
+   "vo": "Birinci: seçim. Bir neçə kreativ olanda Meta hansının daha yaxşı işlədiyini özü görür."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Fərqli insan", "sub": "Biri videoya, biri _şəkilə_ baxır", "visual": "bars",
+   "cap": "İkinci: hər kəs fərqli şeyə baxır",
+   "vo": "İkinci: insanlar fərqlidir. Biri videoya baxır, biri şəklə, biri qiymətə."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "red", "title": "Yorulma", "sub": "Tək kreativ ~tez köhnəlir~", "visual": "cross",
+   "cap": "Üçüncü: tək kreativ tez yorulur",
+   "vo": "Üçüncü: eyni şəkli hər gün görən adam artıq onu görmür. Tək kreativ tez köhnəlir."},
+  {"kind": "list", "dur": 5.0, "title": "Nə test et", "items": ["Fərqli qarmaq", "Video və şəkil", "Qiymətli və qiymətsiz", "Fərqli fon"],
+   "cap": "Fərqli qarmaq, format, təklif",
+   "vo": "Nəyi test edək? Fərqli qarmaq, video və şəkil, qiymətli və qiymətsiz variant."},
+  {"kind": "compare", "dur": 4.8, "title": "Düzgün yanaşma", "bad": "1 kreativ, sonra gözlə", "good": "3-5 kreativ, zəifi söndür", "badLabel": "SƏHV", "goodLabel": "DÜZ",
+   "cap": "Zəif kreativi söndür, güclünü saxla",
+   "vo": "Bir neçə gündən sonra nəticəyə bax: zəifi söndür, güclünü saxla."},
+  {"kind": "cta", "dur": 4.4, "small": "Kreativlərinə baxım?", "big": "TEST", "sub": "Direktə *KREATİV* yaz", "button": "DM: KREATİV →",
+   "cap": "Direktə KREATİV yaz",
+   "vo": "Kreativlərinə birlikdə baxaq? Direktə KREATİV yaz."}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-07-instagram-xerite",
+ "type": "reel",
+ "tag": "INSTAGRAM",
+ "musicSeed": 120,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Müştəri səni yaxınlıqda axtarır", "big": "Xəritə", "sub": "Biznesin *xəritədə* görünürmü?",
+   "cap": "Biznesin Instagram xəritəsində görünür?",
+   "vo": "Müştəri yaxınlıqda yer axtarır. Bəs sənin biznesin xəritədə görünür?"},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Məkan nişanı", "sub": "Hər post və Reels-ə *məkan* əlavə et", "visual": "target",
+   "cap": "Birinci: hər posta məkan nişanı",
+   "vo": "Birinci: hər post və Reels-ə məkan nişanı əlavə et. Belə məkan səhifəsində də görünürsən."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Story", "sub": "Story-də _məkan_ stikeri", "visual": "bars",
+   "cap": "İkinci: story-də məkan stikeri",
+   "vo": "İkinci: story-lərdə məkan stikerini işlət. Müştərilərin də səni belə nişanlasın."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "red", "title": "Profil", "sub": "Ünvan ~boş~ qalmasın", "visual": "cross",
+   "cap": "Üçüncü: profildə ünvan olsun",
+   "vo": "Üçüncü: biznes profilində ünvanı doldur. Ünvan boşdursa, müştəri səni tapa bilmir."},
+  {"kind": "list", "dur": 5.0, "title": "Bunu da et", "items": ["Google Xəritədə profil aç", "Eyni ad və ünvan", "İş saatlarını yaz", "Rəy istə"],
+   "cap": "Google Xəritəni də unutma",
+   "vo": "Google Xəritədə də profil aç: eyni ad, eyni ünvan, iş saatları və müştəri rəyləri."},
+  {"kind": "compare", "dur": 4.6, "title": "Fərq", "bad": "Məkansız post", "good": "Məkanlı post + ünvan", "badLabel": "SƏHV", "goodLabel": "DÜZ",
+   "cap": "Məkan nişanı pulsuz görünürlükdür",
+   "vo": "Məkan nişanı pulsuzdur, amma yaxınlıqdakı müştəri üçün səni görünən edir."},
+  {"kind": "cta", "dur": 4.4, "small": "Profilinə baxım?", "big": "MƏKAN", "sub": "Direktə *XƏRİTƏ* yaz", "button": "DM: XƏRİTƏ →",
+   "cap": "Direktə XƏRİTƏ yaz",
+   "vo": "Profilini birlikdə yoxlayaq? Direktə XƏRİTƏ yaz."}
+ ]
+}
