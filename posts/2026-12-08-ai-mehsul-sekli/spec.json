@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-08-ai-mehsul-sekli",
+ "type": "reel",
+ "tag": "AI",
+ "musicSeed": 122,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Studiya yoxdur? Problem deyil", "big": "Telefon", "sub": "AI ilə *studiya* məhsul şəkli",
+   "cap": "Telefondan studiya kimi məhsul şəkli",
+   "vo": "Studiya yoxdur? Telefonla çəkdiyin məhsul şəklini AI ilə studiya görüntüsünə çevir."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Düz çək", "sub": "Gün işığı, *təmiz* fon, kəskin kadr", "visual": "target",
+   "cap": "Birinci: şəkli düzgün çək",
+   "vo": "Birinci: şəkli gün işığında, sadə fonda və kəskin çək. AI pis şəkli xilas etmir."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Fonu sil", "sub": "Canva və ya _ChatGPT_ fonu ayırır", "visual": "bars",
+   "cap": "İkinci: fonu sil",
+   "vo": "İkinci: fonu sil. Canva və ya ChatGPT kimi alətlər məhsulu fondan ayırır."},
+  {"kind": "chat", "dur": 5.4, "title": "Fon promptu",
+   "msgs": [{"from": "user", "text": "Məhsulu dəyişmə. Arxaya ağ mərmər masa və yumşaq gün işığı qoy."},
+            {"from": "ai", "text": "Hazırdır: məhsul eyni, fon studiya görüntüsündə."}],
+   "cap": "Üçüncü: yeni fonu təsvir et",
+   "vo": "Üçüncü: yeni fonu sözlə təsvir et. Mütləq yaz: məhsulu dəyişmə."},
+  {"kind": "compare", "dur": 4.8, "title": "Diqqət", "bad": "Məhsulun rəngi, forması dəyişib", "good": "Məhsul eyni, yalnız fon yeni", "badLabel": "SƏHV", "goodLabel": "DÜZ",
+   "cap": "Məhsul real qalmalıdır",
+   "vo": "Ən vacibi: məhsul real qalmalıdır. Rəngi dəyişsə, müştəri aldanmış hiss edəcək."},
+  {"kind": "list", "dur": 4.6, "title": "Son yoxlama", "items": ["Rəng eynidir?", "Loqo düzdür?", "Kölgə təbiidir?"],
+   "cap": "Rəngi, loqonu, kölgəni yoxla",
+   "vo": "Paylaşmadan əvvəl yoxla: rəng, loqo və kölgə təbii görünürmü."},
+  {"kind": "cta", "dur": 4.4, "small": "Promptu istəyirsən?", "big": "ŞƏKİL", "sub": "Direktə *ŞƏKİL* yaz", "button": "DM: ŞƏKİL →",
+   "cap": "Direktə ŞƏKİL yaz",
+   "vo": "Hazır promptu istəyirsən? Direktə ŞƏKİL yaz."}
+ ]
+}

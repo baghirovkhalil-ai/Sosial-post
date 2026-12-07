@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-08-pulsuz-catdirilma",
+ "type": "reel",
+ "tag": "PSİXOLOGİYA",
+ "musicSeed": 121,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Endirim, yoxsa pulsuz çatdırılma?", "big": "Pulsuz", "sub": "Endirimdən *güclü* işləyir",
+   "cap": "Pulsuz çatdırılma endirimdən niyə güclüdür?",
+   "vo": "Endirim edirsən, amma satış artmır? Bəlkə pulsuz çatdırılma daha yaxşı işləyəcək."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Sıfır effekti", "sub": "*Pulsuz* sözü beyində ayrıca işləyir", "visual": "target",
+   "cap": "Birinci: pulsuz sözünün gücü",
+   "vo": "Birinci: pulsuz sözü. İnsan sıfır qiyməti adi endirimdən daha güclü hiss edir."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "red", "title": "Əlavə xərc", "sub": "Sonda çıxan qiymət ~ağrıdır~", "visual": "cross",
+   "cap": "İkinci: sonda çıxan xərc səbəti boşaldır",
+   "vo": "İkinci: sifarişin sonunda çıxan çatdırılma haqqı ağrı verir. Çox adam elə orada imtina edir."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "yellow", "title": "Maneə yox", "sub": "Qiymət yox, _maneə_ aradan qalxır", "visual": "bars",
+   "cap": "Üçüncü: maneəni götürürsən",
+   "vo": "Üçüncü: sən qiyməti salmırsan, sadəcə almağın qarşısındakı maneəni götürürsən."},
+  {"kind": "compare", "dur": 4.8, "title": "Eyni xərc, fərqli hiss", "bad": "Məhsula 5 manat endirim", "good": "Çatdırılma pulsuz", "badLabel": "ZƏİF", "goodLabel": "GÜCLÜ",
+   "cap": "Eyni pul, amma fərqli hiss",
+   "vo": "Bəzən xərc eynidir, amma pulsuz çatdırılma müştəriyə daha cəlbedici görünür."},
+  {"kind": "list", "dur": 5.0, "title": "Necə tətbiq et", "items": ["Çatdırılmanı qiymətə daxil et", "Minimum məbləğ qoy", "Bunu ilk ekranda yaz"],
+   "cap": "Qiymətə daxil et, minimum məbləğ qoy",
+   "vo": "Necə edək? Çatdırılmanı qiymətə daxil et, ya da minimum məbləğ qoy və bunu ilk ekranda yaz."},
+  {"kind": "cta", "dur": 4.4, "small": "Təklifinə birlikdə baxaq?", "big": "TƏKLİF", "sub": "Direktə *TƏKLİF* yaz", "button": "DM: TƏKLİF →",
+   "cap": "Direktə TƏKLİF yaz",
+   "vo": "Təklifini birlikdə quraq? Direktə TƏKLİF yaz."}
+ ]
+}
