@@ -532,7 +532,7 @@
  },
  {
   "n": 60,
-  "status": "todo",
+  "status": "done", "date": "2026-12-08",
   "format": "reel",
   "pillar": "Psixologiya",
   "hook": "Pulsuz çatdırılma niyə endirimdən yaxşı işləyir",
@@ -540,7 +540,7 @@
  },
  {
   "n": 61,
-  "status": "todo",
+  "status": "done", "date": "2026-12-08",
   "format": "reel",
   "pillar": "AI",
   "hook": "AI ilə məhsul şəkli: telefondan studiya görüntüsü",

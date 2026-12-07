@@ -96,4 +96,6 @@
 | 2026-12-06 20:00 | Dekabrda satışı artıran 5 Yeni il ideyası | reel | Biznes | v3, seed 118, #57, Metricool 455575214 |
 | 2026-12-07 12:00 | Reklamda niyə 3-5 kreativ lazımdır | reel | Ads | v3, seed 119, #58, Metricool 456590402 |
 | 2026-12-07 20:00 | Instagram xəritəsi: məkan nişanı + Google Xəritə | reel | Instagram | v3, seed 120, #59, Metricool 456590437 |
+| 2026-12-08 12:00 | Pulsuz çatdırılma niyə endirimdən yaxşı işləyir | reel | Psixologiya | v3, seed 121, #60, Metricool 458064629 |
+| 2026-12-08 20:00 | AI ilə məhsul şəkli: telefondan studiya görüntüsü | reel | AI | v3, seed 122, #61, Metricool 458064677 |
 - 2026-12-06 (bazar, həftəlik IG statistika 11-29…12-06): ƏN YAXŞI — Google Maps/KONUM (12-03, Khalil-in öz postu) 849 baxış, 56 saxlama; Reklamda auditoriyanı daraltma (12-02) 715 baxış/51 saxlama; Repost düyməsi (12-05) 713/52. ZƏİF — "fikirləşim" (12-05 20:00, 1 gündən az) 35 baxış; Meta AI yoxla 127; AI rəy cavabları 109; WhatsApp hazır cavablar 105; Sosial sübut 103. Nəticə: praktik Ads/Instagram/yerli görünürlük (xəritə) mövzuları saxlanılır — növbəti həftə bunları prioritetləşdir. ideas.json-a 5 yeni ideya (#63–67) əlavə edildi.
