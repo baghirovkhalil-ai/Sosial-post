@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-09-musteri-qaytar",
+ "type": "reel",
+ "tag": "BİZNES",
+ "musicSeed": 123,
+ "scenes": [
+  {"kind": "hook", "dur": 4.2, "small": "Müştəri 1 dəfə aldı, sonra yoxa çıxdı?", "big": "2-ci alış", "sub": "Onu *geri qaytar*",
+   "cap": "Müştərini 2-ci dəfə necə qaytarmalı?",
+   "vo": "Müştəri bir dəfə alıb yoxa çıxır? Gəl onu ikinci dəfə almağa qaytaraq."},
+  {"kind": "step", "dur": 4.6, "num": "01", "color": "cyan", "title": "Təşəkkür mesajı", "sub": "Alışdan sonra *səmimi* bir mesaj", "visual": "target",
+   "cap": "Birinci: alışdan sonra təşəkkür et",
+   "vo": "Birinci: alışdan sonra qısa, səmimi təşəkkür mesajı yaz. Bunu çox az biznes edir."},
+  {"kind": "step", "dur": 4.6, "num": "02", "color": "yellow", "title": "Növbəti alışa bonus", "sub": "_Müddətli_ bonus ver", "visual": "bars",
+   "cap": "İkinci: növbəti alış üçün bonus",
+   "vo": "İkinci: növbəti alış üçün kiçik bonus ver. Amma müddəti olsun, məsələn 14 gün."},
+  {"kind": "step", "dur": 4.6, "num": "03", "color": "red", "title": "Vaxtında xatırlat", "sub": "Məhsul ~bitəndə~ yaz", "visual": "target",
+   "cap": "Üçüncü: məhsul bitəndə xatırlat",
+   "vo": "Üçüncü: məhsul bitəcəyi vaxtı təxmin et və həmin vaxt xatırlatma göndər."},
+  {"kind": "compare", "dur": 4.8, "title": "Hansı daha ucuzdur?", "bad": "Hər dəfə yeni müştəri üçün reklam", "good": "Köhnə müştəriyə 1 mesaj", "badLabel": "BAHA", "goodLabel": "UCUZ",
+   "cap": "Yeni müştəri tapmaq daha bahadır",
+   "vo": "Yeni müştəri üçün hər dəfə reklama pul verirsən. Köhnə müştəriyə isə bir mesaj kifayət edir."},
+  {"kind": "list", "dur": 5.0, "title": "Bu gün başla", "items": ["Müştəri siyahısı tut", "Alış tarixini yaz", "Hazır mesaj şablonu"],
+   "cap": "Siyahı, tarix, hazır şablon",
+   "vo": "Bu gündən başla: müştəri siyahısı tut, alış tarixini yaz və hazır mesaj şablonu düzəlt."},
+  {"kind": "cta", "dur": 4.4, "small": "Sistemi birlikdə quraq?", "big": "SADİQ", "sub": "Direktə *SADİQ* yaz", "button": "DM: SADİQ →",
+   "cap": "Direktə SADİQ yaz",
+   "vo": "Sadiq müştəri sistemini birlikdə quraq? Direktə SADİQ yaz."}
+ ]
+}

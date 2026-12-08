@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-09-mesaj-reklami",
+ "type": "reel",
+ "tag": "META ADS",
+ "musicSeed": 124,
+ "scenes": [
+  {
+   "kind": "hook",
+   "dur": 4.2,
+   "small": "Reklam DM gətirir, satış yoxdur?",
+   "big": "DM ≠ satış",
+   "sub": "Problem *cavabdadır*",
+   "cap": "Mesaj reklamı DM gətirir, bəs satış?",
+   "vo": "Mesaj reklamı DM gətirir, amma satış yoxdur? Problem reklamda yox, cavabdadır."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "01",
+   "color": "cyan",
+   "title": "Hazır salam",
+   "sub": "İlk mesajı *sən* yaz",
+   "visual": "target",
+   "cap": "Birinci: hazır salam mesajı qur",
+   "vo": "Birinci: reklamda hazır salam mesajı və sual düymələri qur. Müştəri yazmağa başlamaqda çətinlik çəkməsin."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "02",
+   "color": "red",
+   "title": "Gec cavab",
+   "sub": "Gözləyən müştəri ~soyuyur~",
+   "visual": "cross",
+   "cap": "İkinci: gec cavab satışı öldürür",
+   "vo": "İkinci: gec cavab. Müştəri bir neçə səhifəyə yazır, kim tez cavab verirsə, o satır."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "03",
+   "color": "yellow",
+   "title": "Qiymət sualı",
+   "sub": "Rəqəm + _dəyər_ + sual",
+   "visual": "bars",
+   "cap": "Üçüncü: qiymət sualına düzgün cavab",
+   "vo": "Üçüncü: qiyməti soranda gizlətmə. Qiyməti yaz, nə daxildir de və sonda sual ver."
+  },
+  {
+   "kind": "chat",
+   "dur": 5.4,
+   "title": "Cavab şablonu",
+   "msgs": [
+    {
+     "from": "user",
+     "text": "Qiyməti nədir?",
+     "label": "MÜŞTƏRİ"
+    },
+    {
+     "from": "ai",
+     "text": "45 manat, çatdırılma daxil. Hansı ölçü lazımdır?",
+     "label": "SƏN"
+    }
+   ],
+   "cap": "Qiymət, nə daxildir, sual",
+   "vo": "Məsələn: qırx beş manat, çatdırılma daxil. Sizə hansı ölçü lazımdır?"
+  },
+  {
+   "kind": "list",
+   "dur": 5.0,
+   "title": "Yoxlama siyahısı",
+   "items": [
+    "Hazır salam və suallar",
+    "Tez cavab",
+    "Qiymət + dəyər + sual"
+   ],
+   "cap": "Salam, sürət, şablon",
+   "vo": "Yadda saxla: hazır salam, tez cavab və qiymət sualına şablon."
+  },
+  {
+   "kind": "cta",
+   "dur": 4.4,
+   "small": "DM-lərin satışa çevrilsin?",
+   "big": "SATIŞ",
+   "sub": "Direktə *SATIŞ* yaz",
+   "button": "DM: SATIŞ →",
+   "cap": "Direktə SATIŞ yaz",
+   "vo": "Mesajların satışa çevrilsin istəyirsən? Direktə SATIŞ yaz."
+  }
+ ]
+}
