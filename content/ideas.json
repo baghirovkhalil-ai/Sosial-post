@@ -532,7 +532,8 @@
  },
  {
   "n": 60,
-  "status": "done", "date": "2026-12-08",
+  "status": "done",
+  "date": "2026-12-08",
   "format": "reel",
   "pillar": "Psixologiya",
   "hook": "Pulsuz çatdırılma niyə endirimdən yaxşı işləyir",
@@ -540,7 +541,8 @@
  },
  {
   "n": 61,
-  "status": "done", "date": "2026-12-08",
+  "status": "done",
+  "date": "2026-12-08",
   "format": "reel",
   "pillar": "AI",
   "hook": "AI ilə məhsul şəkli: telefondan studiya görüntüsü",
@@ -548,19 +550,21 @@
  },
  {
   "n": 62,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Biznes",
   "hook": "Müştərini 2-ci dəfə almağa necə qaytarmalı",
-  "angle": "Təşəkkür mesajı, bonus, xatırlatma"
+  "angle": "Təşəkkür mesajı, bonus, xatırlatma",
+  "date": "2026-12-09"
  },
  {
   "n": 63,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Ads",
   "hook": "Reklamın 'mesaj' məqsədi: DM-ə gələni satışa çevir",
-  "angle": "Hazır salam mesajı, sürətli cavab, qiymət sualına cavab şablonu"
+  "angle": "Hazır salam mesajı, sürətli cavab, qiymət sualına cavab şablonu",
+  "date": "2026-12-09"
  },
  {
   "n": 64,
@@ -593,5 +597,85 @@
   "pillar": "Biznes",
   "hook": "Kiçik biznes üçün yerli SEO: '...yaxınlıqda' axtarışı",
   "angle": "Google profil, ünvan eyni olsun, şəkillər, iş saatları"
+ },
+ {
+  "n": 68,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "AI",
+  "hook": "ChatGPT ilə rəqibin Instagram-ını 5 dəqiqəyə analiz et",
+  "angle": "Prompt: son postlar, təkliflər, zəif yerlər — nəyi fərqli edə bilərsən"
+ },
+ {
+  "n": 69,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Ads",
+  "hook": "Reklam büdcəsi: gündə 5 manat kifayətdirmi?",
+  "angle": "Nə vaxt kifayətdir, nə vaxt yox; test müddəti; nəticəni necə ölçmək"
+ },
+ {
+  "n": 70,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Instagram",
+  "hook": "Bio-nu 3 sətirdə satışa çevir",
+  "angle": "Kim üçün, nə verirsən, növbəti addım (DM/link)"
+ },
+ {
+  "n": 71,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Psixologiya",
+  "hook": "3 qiymət paketi: niyə ortanı seçirlər",
+  "angle": "Yem effekti, paket adları, ən çox satılan nişanı"
+ },
+ {
+  "n": 72,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Biznes",
+  "hook": "Yeni il kampaniyası: son həftədə nə etməli",
+  "angle": "Hədiyyə paketləri, son sifariş tarixi, çatdırılma vədi"
+ },
+ {
+  "n": 73,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Ads",
+  "hook": "Reklamda ilk 3 saniyə: kreativ niyə 'yanır'",
+  "angle": "Hook, mətn ekranda, məhsul ilk kadrda"
+ },
+ {
+  "n": 74,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Instagram",
+  "hook": "Story-də satış: 5 story ardıcıllığı",
+  "angle": "Problem, həll, sübut, təklif, sorğu/DM"
+ },
+ {
+  "n": 75,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "AI",
+  "hook": "AI ilə 30 günlük kontent planı 1 promptla",
+  "angle": "Sütunlar, format, gün — sonra əl ilə redaktə"
+ },
+ {
+  "n": 76,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Psixologiya",
+  "hook": "'Son 3 ədəd' işləyir, amma yalan olsa?",
+  "angle": "Real qıtlıq vs saxta qıtlıq — etibar itkisi"
+ },
+ {
+  "n": 77,
+  "status": "todo",
+  "format": "reel",
+  "pillar": "Biznes",
+  "hook": "WhatsApp Business kataloqu: müştəri soruşmadan qiyməti görsün",
+  "angle": "Kataloq, qısa link, avtomatik salam"
  }
 ]
