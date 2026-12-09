@@ -100,4 +100,6 @@
 | 2026-12-08 20:00 | AI ilə məhsul şəkli: telefondan studiya görüntüsü | reel | AI | v3, seed 122, #61, Metricool 458064677 |
 | 2026-12-09 12:00 | Müştərini 2-ci dəfə almağa necə qaytarmalı | reel | Biznes | v3, seed 123, #62, Metricool 459606647 |
 | 2026-12-09 20:00 | Mesaj reklamı DM gətirir, satış yox: 3 səbəb | reel | Ads | v3, seed 124, #63, Metricool 459606686 |
+| 2026-12-10 12:00 | Google Xəritədə 5 ulduz: rəyi necə istəməli | reel | Instagram | v3, seed 125, #64, Metricool 461150575 |
+| 2026-12-10 20:00 | Boost düyməsi vs Reklam meneceri | reel | Ads | v3, seed 126, #65, Metricool 461150632 |
 - 2026-12-06 (bazar, həftəlik IG statistika 11-29…12-06): ƏN YAXŞI — Google Maps/KONUM (12-03, Khalil-in öz postu) 849 baxış, 56 saxlama; Reklamda auditoriyanı daraltma (12-02) 715 baxış/51 saxlama; Repost düyməsi (12-05) 713/52. ZƏİF — "fikirləşim" (12-05 20:00, 1 gündən az) 35 baxış; Meta AI yoxla 127; AI rəy cavabları 109; WhatsApp hazır cavablar 105; Sosial sübut 103. Nəticə: praktik Ads/Instagram/yerli görünürlük (xəritə) mövzuları saxlanılır — növbəti həftə bunları prioritetləşdir. ideas.json-a 5 yeni ideya (#63–67) əlavə edildi.

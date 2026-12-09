@@ -568,19 +568,21 @@
  },
  {
   "n": 64,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Instagram",
   "hook": "Google Xəritədə 5 ulduz: rəyi necə istəməli",
-  "angle": "QR kod, satışdan sonra mesaj, cavab vermək — rəy almağın düzgün yolu"
+  "angle": "QR kod, satışdan sonra mesaj, cavab vermək — rəy almağın düzgün yolu",
+  "date": "2026-12-10"
  },
  {
   "n": 65,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Ads",
   "hook": "Boost düyməsi vs Reklam meneceri: nə fərqi var",
-  "angle": "Məqsəd seçimi, auditoriya, kreativ test — boost nə vaxt kifayətdir"
+  "angle": "Məqsəd seçimi, auditoriya, kreativ test — boost nə vaxt kifayətdir",
+  "date": "2026-12-10"
  },
  {
   "n": 66,
