@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-10-google-rey",
+ "type": "reel",
+ "tag": "GOOGLE XƏRİTƏ",
+ "musicSeed": 125,
+ "scenes": [
+  {"kind":"hook","dur":4.2,"small":"Müştəri razıdır, amma rəy yazmır?","big":"5 ulduz","sub":"Sadəcə *istəmək* lazımdır","cap":"Müştəri razıdır, rəy yazmır?","vo":"Müştərin razıdır, amma Google Xəritədə rəy yazmır? Çünki sən heç istəməmisən."},
+  {"kind":"step","dur":4.6,"num":"01","color":"cyan","title":"QR kod","sub":"Kassada, masada, *paketdə*","visual":"target","cap":"Birinci: rəy linkini QR kod et","vo":"Birinci: Google rəy linkini QR koda çevir və kassaya, masaya, paketə qoy."},
+  {"kind":"step","dur":4.6,"num":"02","color":"yellow","title":"Satışdan sonra","sub":"Mesajda _bir klik_ link","visual":"bars","cap":"İkinci: satışdan sonra mesaj at","vo":"İkinci: satışdan bir gün sonra WhatsApp-da qısa mesaj at və birbaşa rəy linkini göndər."},
+  {"kind":"chat","dur":5.4,"title":"Mesaj şablonu","msgs":[{"from":"ai","text":"Sifarişiniz xoşunuza gəldi? 1 dəqiqəlik rəyiniz bizə çox kömək edər","label":"SƏN"},{"from":"user","text":"Əlbəttə, indi yazıram","label":"MÜŞTƏRİ"}],"cap":"Qısa, səmimi, bir link","vo":"Məsələn: sifarişiniz xoşunuza gəldi? Bir dəqiqəlik rəyiniz bizə çox kömək edər."},
+  {"kind":"step","dur":4.6,"num":"03","color":"cyan","title":"Hər rəyə cavab","sub":"Pis rəyə də *sakit* cavab","visual":"target","cap":"Üçüncü: hər rəyə cavab ver","vo":"Üçüncü: hər rəyə cavab ver, pis rəyə də. Yeni müştəri sənin cavabını oxuyur."},
+  {"kind":"compare","dur":4.8,"title":"Etmə","bad":"Rəyə görə ~endirim~ vermək","good":"Sadəcə xahiş etmək","badLabel":"QADAĞAN","goodLabel":"DÜZGÜN","cap":"Rəy üçün endirim vermə","vo":"Diqqət: rəyə görə endirim və ya hədiyyə vermək Google qaydalarına ziddir. Sadəcə xahiş et."},
+  {"kind":"cta","dur":4.4,"small":"Rəy linkini necə almaq olar?","big":"RƏY","sub":"Direktə *RƏY* yaz","button":"DM: RƏY →","cap":"Direktə RƏY yaz","vo":"Rəy linkini necə alacağını bilmirsən? Direktə RƏY yaz."}
+ ]
+}

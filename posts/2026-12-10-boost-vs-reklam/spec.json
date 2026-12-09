@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-10-boost-vs-reklam",
+ "type": "reel",
+ "tag": "META ADS",
+ "musicSeed": 126,
+ "scenes": [
+  {
+   "kind": "hook",
+   "dur": 4.2,
+   "small": "Postun altındakı mavi düymə",
+   "big": "BOOST?",
+   "sub": "Yoxsa *Reklam meneceri*?",
+   "cap": "Boost düyməsi, yoxsa Reklam meneceri?",
+   "vo": "Postun altındakı Boost düyməsi, yoxsa Reklam meneceri? Fərq pulunun hara getməsindədir."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "01",
+   "color": "cyan",
+   "title": "Məqsəd",
+   "sub": "Menecerdə _satış_ və _lead_ var",
+   "visual": "target",
+   "cap": "Birinci fərq: məqsəd seçimi",
+   "vo": "Birinci fərq: məqsəd. Reklam menecerində satış, lead, mesaj kimi məqsədləri dəqiq seçirsən."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "02",
+   "color": "yellow",
+   "title": "Test",
+   "sub": "Bir neçə *kreativ* yan-yana",
+   "visual": "bars",
+   "cap": "İkinci fərq: kreativ testi",
+   "vo": "İkinci fərq: test. Menecerdə bir neçə kreativi və auditoriyanı yan-yana yoxlaya bilirsən."
+  },
+  {
+   "kind": "step",
+   "dur": 4.6,
+   "num": "03",
+   "color": "red",
+   "title": "Nəzarət",
+   "sub": "Yerləşdirmə, büdcə, ~kor atış~ yox",
+   "visual": "cross",
+   "cap": "Üçüncü fərq: tam nəzarət",
+   "vo": "Üçüncü fərq: nəzarət. Reklamın harada çıxacağını, büdcəni və cədvəli özün idarə edirsən."
+  },
+  {
+   "kind": "list",
+   "dur": 5.0,
+   "title": "Boost kifayətdir, əgər:",
+   "items": [
+    "Post artıq yaxşı gedir",
+    "Məqsəd: çox görüntü",
+    "Tez lazımdır"
+   ],
+   "cap": "Boost nə vaxt kifayətdir",
+   "vo": "Boost bu halda kifayətdir: post artıq yaxşı gedir, məqsəd çox görüntüdür və tez lazımdır."
+  },
+  {
+   "kind": "list",
+   "dur": 4.8,
+   "title": "Qısa qayda",
+   "items": [
+    "Bəyənmə lazımdır → Boost",
+    "Satış lazımdır → Menecer",
+    "Hər halda: test et"
+   ],
+   "cap": "Məqsədə görə seç",
+   "vo": "Qısa qayda: bəyənmə lazımdırsa Boost, satış lazımdırsa Reklam meneceri. Hər halda test et."
+  },
+  {
+   "kind": "cta",
+   "dur": 4.4,
+   "small": "Reklamın pulu yandırır?",
+   "big": "ADS",
+   "sub": "Direktə *ADS* yaz",
+   "button": "DM: ADS →",
+   "cap": "Direktə ADS yaz",
+   "vo": "Reklam pulunu yandırırsan? Direktə ADS yaz, birlikdə baxaq."
+  }
+ ]
+}
