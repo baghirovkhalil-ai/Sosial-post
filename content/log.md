@@ -103,3 +103,4 @@
 | 2026-12-10 12:00 | Google Xəritədə 5 ulduz: rəyi necə istəməli | reel | Instagram | v3, seed 125, #64, Metricool 461150575 |
 | 2026-12-10 20:00 | Boost düyməsi vs Reklam meneceri | reel | Ads | v3, seed 126, #65, Metricool 461150632 |
 - 2026-12-06 (bazar, həftəlik IG statistika 11-29…12-06): ƏN YAXŞI — Google Maps/KONUM (12-03, Khalil-in öz postu) 849 baxış, 56 saxlama; Reklamda auditoriyanı daraltma (12-02) 715 baxış/51 saxlama; Repost düyməsi (12-05) 713/52. ZƏİF — "fikirləşim" (12-05 20:00, 1 gündən az) 35 baxış; Meta AI yoxla 127; AI rəy cavabları 109; WhatsApp hazır cavablar 105; Sosial sübut 103. Nəticə: praktik Ads/Instagram/yerli görünürlük (xəritə) mövzuları saxlanılır — növbəti həftə bunları prioritetləşdir. ideas.json-a 5 yeni ideya (#63–67) əlavə edildi.
+- 2026-12-10 17:55 — baghirovkhalil.com yenilənmə reeli (ağ fon, Arif səsi, AUDIT CTA), xüsusi post, yalnız Instagram
