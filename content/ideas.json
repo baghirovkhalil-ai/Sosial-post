@@ -586,19 +586,21 @@
  },
  {
   "n": 66,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Instagram",
   "hook": "Saxlanılan Reels: 'yadda saxla' niyə like-dan dəyərlidir",
-  "angle": "Faydalı siyahı, addım-addım, checklist formatı"
+  "angle": "Faydalı siyahı, addım-addım, checklist formatı",
+  "date": "2026-12-11 12:00"
  },
  {
   "n": 67,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Biznes",
   "hook": "Kiçik biznes üçün yerli SEO: '...yaxınlıqda' axtarışı",
-  "angle": "Google profil, ünvan eyni olsun, şəkillər, iş saatları"
+  "angle": "Google profil, ünvan eyni olsun, şəkillər, iş saatları",
+  "date": "2026-12-11 20:00"
  },
  {
   "n": 68,
