@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-11-yerli-seo",
+ "type": "reel",
+ "tag": "YERLİ SEO",
+ "musicSeed": 128,
+ "scenes": [
+  {"kind":"hook","dur":4.2,"small":"Müştəri Google-a yazır:","big":"YAXINLIQDA","sub":"Sən *çıxırsan*?","cap":"Müştəri 'yaxınlıqda' yazanda sən çıxırsan?","vo":"Müştəri Google-a yazır: yaxınlıqda kafe, yaxınlıqda bərbər. Sən orada çıxırsan?"},
+  {"kind":"list","dur":5.0,"title":"Google 3 şeyə baxır:","items":["Uyğunluq","Məsafə","Tanınmışlıq"],"cap":"Google 3 şeyə baxır","vo":"Google özü deyir: yerli nəticədə üç şeyə baxır. Uyğunluq, məsafə və tanınmışlıq."},
+  {"kind":"step","dur":4.6,"num":"01","color":"cyan","title":"Profil","sub":"Google Biznes Profilini *tam* doldur","visual":"target","cap":"Birinci: profili tam doldur","vo":"Birinci: Google Biznes Profilini tam doldur. Düzgün kateqoriya, xidmətlər və qısa təsvir."},
+  {"kind":"step","dur":4.6,"num":"02","color":"yellow","title":"Eyni ünvan","sub":"Ad, ünvan, nömrə _hər yerdə eyni_","visual":"bars","cap":"İkinci: ünvan hər yerdə eyni","vo":"İkinci: ad, ünvan və nömrə hər yerdə eyni olsun. Saytda, Instagram-da, xəritədə."},
+  {"kind":"step","dur":4.6,"num":"03","color":"cyan","title":"Canlı saxla","sub":"Yeni *şəkil*, düz iş saatı","visual":"target","cap":"Üçüncü: şəkil və iş saatı","vo":"Üçüncü: profili canlı saxla. Real şəkillər əlavə et, iş saatlarını bayramda da yenilə."},
+  {"kind":"compare","dur":4.8,"title":"Etmə","bad":"Ada ~açar söz~ doldurmaq","good":"Real biznes adı","badLabel":"RİSK","goodLabel":"DÜZGÜN","cap":"Ada açar söz doldurma","vo":"Diqqət: biznes adına açar söz doldurma. Bu Google qaydalarına ziddir, profil bloklana bilər."},
+  {"kind":"cta","dur":4.4,"small":"Xəritədə görünmürsən?","big":"XƏRİTƏ","sub":"Direktə *XƏRİTƏ* yaz","button":"DM: XƏRİTƏ →","cap":"Direktə XƏRİTƏ yaz","vo":"Xəritədə görünmürsən? Direktə XƏRİTƏ yaz, profilinə birlikdə baxaq."}
+ ]
+}

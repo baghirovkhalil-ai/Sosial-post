@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-11-saxla-reels",
+ "type": "reel",
+ "tag": "INSTAGRAM",
+ "musicSeed": 127,
+ "scenes": [
+  {"kind":"hook","dur":4.2,"small":"100 like, 0 saxlama?","big":"SAXLA","sub":"Like-dan *daha dəyərli* siqnal","cap":"100 like var, amma heç kim saxlamır?","vo":"Reels-in yüz like yığır, amma heç kim saxlamır? Problem buradadır."},
+  {"kind":"compare","dur":4.8,"title":"Fərq nədir?","bad":"Like: 1 saniyəlik ~refleks~","good":"Saxla: yenə qayıdacağam","badLabel":"LIKE","goodLabel":"SAXLA","cap":"Like refleksdir, saxlama niyyətdir","vo":"Like bir saniyəlik refleksdir. Saxlamaq isə deməkdir: bu mənə sonra lazım olacaq."},
+  {"kind":"step","dur":4.6,"num":"01","color":"cyan","title":"Siyahı ver","sub":"Addım, *checklist*, şablon","visual":"target","cap":"Birinci: siyahı və checklist ver","vo":"Birinci: siyahı ver. Addımlar, checklist, şablon. İnsan bunu bir dəfəyə yadda saxlaya bilmir."},
+  {"kind":"step","dur":4.6,"num":"02","color":"yellow","title":"Konkret ol","sub":"_Rəqəm_, ad, nümunə","visual":"bars","cap":"İkinci: konkret rəqəm və nümunə","vo":"İkinci: konkret ol. Ümumi məsləhət yox, rəqəm, alət adı və real nümunə ver."},
+  {"kind":"step","dur":4.6,"num":"03","color":"red","title":"Sıx yaz","sub":"Bir baxışda ~oxunmur~","visual":"cross","cap":"Üçüncü: məlumat sıx olsun","vo":"Üçüncü: məlumatı sıx yaz. Bir dəfə baxanda hamısını tutmaq olmasın, qayıtmaq istəsin."},
+  {"kind":"list","dur":5.0,"title":"Çəkməzdən əvvəl yoxla:","items":["Sonra lazım olacaq?","Addım-addımdır?","Sonda: yadda saxla de"],"cap":"Çəkməzdən əvvəl 3 sual","vo":"Çəkməzdən əvvəl özünə sual ver: bu sonra lazım olacaq? Addım-addımdır? Sonda yadda saxla deyirəm?"},
+  {"kind":"cta","dur":4.4,"small":"Reels-in saxlanmır?","big":"REELS","sub":"Direktə *REELS* yaz","button":"DM: REELS →","cap":"Direktə REELS yaz","vo":"Reels-in saxlanmır? Bu videonu yadda saxla və direktə REELS yaz."}
+ ]
+}
