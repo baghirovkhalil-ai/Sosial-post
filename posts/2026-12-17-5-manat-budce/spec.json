@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-17-5-manat-budce",
+ "type": "reel",
+ "tag": "META ADS",
+ "musicSeed": 130,
+ "scenes": [
+  {"kind":"hook","dur":4.2,"small":"Reklama gündə","big":"5 MANAT","sub":"Bu *kifayətdirmi*?","cap":"Reklama gündə 5 manat bəsdir?","vo":"Reklama gündə 5 manat qoyursan. Bəs bu kifayətdirmi? Cavab məqsəddən asılıdır."},
+  {"kind":"compare","dur":5.0,"title":"Nəyə çatır?","bad":"Bahalı məhsula ~hər gün satış~","good":"Mesaj almaq, kreativ yoxlamaq","badLabel":"ÇƏTİN","goodLabel":"OLAR","cap":"Mesaj və test üçün olar","vo":"Mesaj almaq və kreativ yoxlamaq üçün olar. Bahalı məhsula hər gün satış üçün isə çətin."},
+  {"kind":"stat","dur":4.8,"small":"Həftəlik büdcən, manatla","value":35,"suffix":"","label":"Bir mesaj 2 manatdırsa, bu təxminən 17 mesajdır","cap":"Həftədə 35 manat = neçə mesaj?","vo":"Hesabla: həftədə 35 manat edir. Məsələn, bir mesaj 2 manatdırsa, təxminən 17 mesaj alırsan."},
+  {"kind":"step","dur":4.6,"num":"01","color":"cyan","title":"Bölmə","sub":"1 kampaniya, *1 auditoriya*","visual":"target","cap":"Birinci: büdcəni bölmə","vo":"Birinci: kiçik büdcəni bölmə. Bir kampaniya, bir auditoriya, iki-üç kreativ."},
+  {"kind":"step","dur":4.6,"num":"02","color":"red","title":"Tələsmə","sub":"Hər gün ~dəyişiklik~ etmə","visual":"cross","cap":"İkinci: 7 gün toxunma","vo":"İkinci: tələsmə. Ən azı 7 gün gözlə, hər gün dəyişiklik etsən, nəticə oturmur."},
+  {"kind":"step","dur":4.6,"num":"03","color":"yellow","title":"Satışı say","sub":"Like yox, _1 satışın xərci_","visual":"bars","cap":"Üçüncü: bir satışın xərci","vo":"Üçüncü: like yox, satışı say. Xərci satış sayına böl. Qazancından azdırsa, büdcəni artır."},
+  {"kind":"cta","dur":4.4,"small":"Sənə nə qədər büdcə lazımdır?","big":"BÜDCƏ","sub":"Direktə *BÜDCƏ* yaz","button":"DM: BÜDCƏ →","cap":"Direktə BÜDCƏ yaz","vo":"Sənə nə qədər büdcə lazımdır? Direktə BÜDCƏ yaz, birlikdə hesablayaq."}
+ ]
+}

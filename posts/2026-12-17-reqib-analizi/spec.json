@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-17-reqib-analizi",
+ "type": "reel",
+ "tag": "AI",
+ "musicSeed": 129,
+ "scenes": [
+  {"kind":"hook","dur":4.2,"small":"Rəqibin Instagram-ını","big":"5 DƏQİQƏ","sub":"ChatGPT ilə *analiz et*","cap":"Rəqibini 5 dəqiqəyə analiz et","vo":"Rəqibin Instagram-ına saatlarla baxırsan? ChatGPT ilə bunu 5 dəqiqəyə et."},
+  {"kind":"compare","dur":4.8,"title":"Əsas səhv","bad":"Sadəcə ~link~ atmaq","good":"Skrinşot və mətnləri vermək","badLabel":"SƏHV","goodLabel":"DÜZGÜN","cap":"Link atma, skrinşot ver","vo":"Əsas səhv: sadəcə link atmaq. ChatGPT profili aça bilməyə və cavabı uydura bilər."},
+  {"kind":"step","dur":4.6,"num":"01","color":"cyan","title":"Topla","sub":"Profil + son *9 post* skrinşotu","visual":"target","cap":"Birinci: profil və son 9 post","vo":"Birinci: profilin və son 9 postun skrinşotunu çək. Mətnləri də kopyala."},
+  {"kind":"chat","dur":6.0,"title":"02 Promptu yaz","msgs":[{"from":"user","text":"Bu rəqibimdir. Mövzuları, təklifi və zəif yerləri çıxar. Yalnız gördüyünə əsaslan"},{"from":"ai","text":"Qiymət göstərilmir, müştəri rəyi yoxdur, hər post endirimdir"}],"cap":"Yalnız gördüyünə əsaslansın","vo":"İkinci: yaz ki, mövzuları, təklifi və zəif yerləri çıxarsın. Və yalnız gördüyünə əsaslansın."},
+  {"kind":"step","dur":4.6,"num":"03","color":"yellow","title":"Şərhləri oxu","sub":"Müştərinin _cavabsız_ sualları","visual":"bars","cap":"Üçüncü: şərhlərdəki suallar","vo":"Üçüncü: şərhləri də ver. Müştərinin cavabsız qalan sualı sənin növbəti postundur."},
+  {"kind":"list","dur":5.0,"title":"Nəticədə 3 şey yaz:","items":["O nəyi demir?","Mən nəyi sübut edirəm?","Bu həftə nə çəkirəm?"],"cap":"Kopyalama, fərqini tap","vo":"Kopyalama, fərqini tap. O nəyi demir? Mən nəyi sübut edə bilirəm? Bu həftə nə çəkirəm?"},
+  {"kind":"cta","dur":4.4,"small":"Hazır prompt istəyirsən?","big":"RƏQİB","sub":"Direktə *RƏQİB* yaz","button":"DM: RƏQİB →","cap":"Direktə RƏQİB yaz","vo":"Hazır prompt istəyirsən? Direktə RƏQİB yaz, videonu da yadda saxla."}
+ ]
+}
