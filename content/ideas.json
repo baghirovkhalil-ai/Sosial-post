@@ -604,19 +604,21 @@
  },
  {
   "n": 68,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "AI",
   "hook": "ChatGPT ilə rəqibin Instagram-ını 5 dəqiqəyə analiz et",
-  "angle": "Prompt: son postlar, təkliflər, zəif yerlər — nəyi fərqli edə bilərsən"
+  "angle": "Prompt: son postlar, təkliflər, zəif yerlər — nəyi fərqli edə bilərsən",
+  "date": "2026-12-17 12:00"
  },
  {
   "n": 69,
-  "status": "todo",
+  "status": "done",
   "format": "reel",
   "pillar": "Ads",
   "hook": "Reklam büdcəsi: gündə 5 manat kifayətdirmi?",
-  "angle": "Nə vaxt kifayətdir, nə vaxt yox; test müddəti; nəticəni necə ölçmək"
+  "angle": "Nə vaxt kifayətdir, nə vaxt yox; test müddəti; nəticəni necə ölçmək",
+  "date": "2026-12-17 20:00"
  },
  {
   "n": 70,

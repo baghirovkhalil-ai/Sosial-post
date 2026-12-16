@@ -106,3 +106,5 @@
 | 2026-12-11 20:00 | Yerli SEO: 'yaxınlıqda' axtarışı | reel | Biznes | v3, seed 128, #67, Metricool 462713642 |
 - 2026-12-06 (bazar, həftəlik IG statistika 11-29…12-06): ƏN YAXŞI — Google Maps/KONUM (12-03, Khalil-in öz postu) 849 baxış, 56 saxlama; Reklamda auditoriyanı daraltma (12-02) 715 baxış/51 saxlama; Repost düyməsi (12-05) 713/52. ZƏİF — "fikirləşim" (12-05 20:00, 1 gündən az) 35 baxış; Meta AI yoxla 127; AI rəy cavabları 109; WhatsApp hazır cavablar 105; Sosial sübut 103. Nəticə: praktik Ads/Instagram/yerli görünürlük (xəritə) mövzuları saxlanılır — növbəti həftə bunları prioritetləşdir. ideas.json-a 5 yeni ideya (#63–67) əlavə edildi.
 - 2026-12-10 17:55 — baghirovkhalil.com yenilənmə reeli (ağ fon, Arif səsi, AUDIT CTA), xüsusi post, yalnız Instagram
+| 2026-12-17 12:00 | ChatGPT ilə rəqib analizi: 5 dəqiqə | reel | AI | v3, seed 129, #68, Metricool 471490524 |
+| 2026-12-17 20:00 | Reklam büdcəsi: gündə 5 manat kifayətdirmi | reel | Ads | v3, seed 130, #69, Metricool 471490588 |
