@@ -108,3 +108,6 @@
 - 2026-12-10 17:55 — baghirovkhalil.com yenilənmə reeli (ağ fon, Arif səsi, AUDIT CTA), xüsusi post, yalnız Instagram
 | 2026-12-17 12:00 | ChatGPT ilə rəqib analizi: 5 dəqiqə | reel | AI | v3, seed 129, #68, Metricool 471490524 |
 | 2026-12-17 20:00 | Reklam büdcəsi: gündə 5 manat kifayətdirmi | reel | Ads | v3, seed 130, #69, Metricool 471490588 |
+| 2026-12-18 12:00 | Yeni ilə 2 həftə qalıb: 4 addım | reel | Biznes | v3, seed 131, #72, Metricool 473163807 |
+| 2026-12-18 20:00 | Bio-nu 3 sətirdə satışa çevir | reel | Instagram | v3, seed 132, #70, Metricool 473163848 |
+- 2026-12-17: ⚠️ 12-17 hər iki reel Instagram-da ERROR "Instagram was disconnected" (YouTube-da paylaşılıb). Instagram Metricool-da yenidən qoşulmalıdır. #72 vaxta bağlı olduğu üçün #71-dən əvvəl götürüldü.
