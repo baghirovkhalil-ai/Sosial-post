@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-18-yeni-il-son-2-hefte",
+ "type": "reel",
+ "tag": "BİZNES",
+ "musicSeed": 131,
+ "scenes": [
+  {"kind":"hook","dur":4.2,"small":"Yeni ilə qalıb cəmi","big":"2 HƏFTƏ","sub":"Satışı *itirmə*","cap":"Yeni ilə 2 həftə qalıb","vo":"Yeni ilə 2 həftə qalıb. Kampaniyan hələ hazır deyil? Bu 4 addım hələ çatır."},
+  {"kind":"compare","dur":4.8,"title":"Nə satırsan?","bad":"Hər şeyə ~endirim~","good":"Hazır hədiyyə paketi","badLabel":"ZƏİF","goodLabel":"GÜCLÜ","cap":"Endirim yox, hazır hədiyyə","vo":"Son günlər insan endirim yox, hazır hədiyyə axtarır. Seçim etməyə vaxtı yoxdur."},
+  {"kind":"step","dur":4.6,"num":"01","color":"cyan","title":"3 paket","sub":"Ona, anaya, *kollegaya*","visual":"bars","cap":"Birinci: kimə görə 3 paket","vo":"Birinci: 3 hazır paket yığ. Adını kimə görə qoy: ona, anaya, kollegaya."},
+  {"kind":"step","dur":4.6,"num":"02","color":"red","title":"Son tarix","sub":"Son sifariş gününü ~gizlətmə~","visual":"target","cap":"İkinci: son sifariş tarixi","vo":"İkinci: son sifariş tarixini yaz. Bioda, storidə, hər postda görünsün."},
+  {"kind":"step","dur":4.6,"num":"03","color":"yellow","title":"Real vəd","sub":"Çatdıra bilmirsənsə, _söz vermə_","visual":"cross","cap":"Üçüncü: real çatdırılma vədi","vo":"Üçüncü: çatdırılmada real söz ver. Gec çatan hədiyyə müştərini itirir."},
+  {"kind":"step","dur":4.8,"num":"04","color":"cyan","title":"Köhnə müştəri","sub":"Əvvəl *onlara* yaz","visual":"target","cap":"Dördüncü: köhnə müştəriyə yaz","vo":"Dördüncü: reklamdan əvvəl köhnə müştərilərə yaz. Onlar səni artıq tanıyır."},
+  {"kind":"cta","dur":4.4,"small":"Paketi birlikdə quraq?","big":"HƏDİYYƏ","sub":"Direktə *HƏDİYYƏ* yaz","button":"DM: HƏDİYYƏ →","cap":"Direktə HƏDİYYƏ yaz","vo":"Paketini birlikdə quraq? Direktə HƏDİYYƏ yaz, videonu da yadda saxla."}
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-18-bio-satis",
+ "type": "reel",
+ "tag": "INSTAGRAM",
+ "musicSeed": 132,
+ "scenes": [
+  {"kind":"hook","dur":4.2,"small":"Bio-n satır,","big":"YA SUSUR?","sub":"*3 sətir* kifayətdir","cap":"Instagram bio-n satır, ya susur?","vo":"Instagram bio-n satır, ya susur? Satması üçün 3 sətir kifayətdir."},
+  {"kind":"compare","dur":5.0,"title":"Fərqə bax","bad":"~Keyfiyyət bizim işimizdir~","good":"Bakıda ofislərə gündəlik nahar","badLabel":"SUSUR","goodLabel":"SATIR","cap":"Şüar yox, konkret təklif","vo":"Keyfiyyət bizim işimizdir. Bu heç nə demir. Bakıda ofislərə gündəlik nahar. Bu isə satır."},
+  {"kind":"step","dur":4.6,"num":"01","color":"cyan","title":"Kim üçün","sub":"Müştəri *özünü tanısın*","visual":"target","cap":"Birinci sətir: kim üçün","vo":"Birinci sətir: kim üçün. Müştəri oxuyanda desin ki, bu mənim üçündür."},
+  {"kind":"step","dur":4.6,"num":"02","color":"yellow","title":"Nə verirsən","sub":"Şüar yox, _konkret nəticə_","visual":"bars","cap":"İkinci sətir: nə verirsən","vo":"İkinci sətir: nə verirsən. Məsələn, saat 12-yə qədər sifariş, 1-də nahar masanda."},
+  {"kind":"step","dur":4.6,"num":"03","color":"cyan","title":"Növbəti addım","sub":"*Bir* addım: DM və ya link","visual":"target","cap":"Üçüncü sətir: növbəti addım","vo":"Üçüncü sətir: növbəti addım. Yalnız biri: ya direktə yaz, ya da linkə keç."},
+  {"kind":"list","dur":5.0,"title":"Yoxla:","items":["Ad hissəsində nə satdığın yazılıb?","Şəhər görünür?","Link işləyir?"],"cap":"Ad, şəhər, link: yoxla","vo":"İndi yoxla: ad hissəsində nə satdığın yazılıb? Şəhər görünür? Link işləyir?"},
+  {"kind":"cta","dur":4.4,"small":"Bio-na baxım?","big":"BİO","sub":"Direktə *BİO* yaz","button":"DM: BİO →","cap":"Direktə BİO yaz","vo":"Bio-na baxmağımı istəyirsən? Direktə BİO yaz."}
+ ]
+}
